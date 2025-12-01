@@ -1,0 +1,9 @@
+body{
+    background-color: rgb(189, 247, 228);
+    color: #ff0084;
+}
+#wrap{
+    width: 80%;
+    margin: 0 auto;
+    background-color: aliceblue;
+}
